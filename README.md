@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> It is kept read-only for reference. No issues or pull requests will be accepted.
+
 # HideMyApp (HMA)
 
 This file describes how to install and evaluate the HMA prototype. HMA is a solution for hiding the
